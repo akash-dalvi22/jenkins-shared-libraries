@@ -1,3 +1,3 @@
-def hello2(String username){
+def call(String username){
     echo "Hello ${username} from jenkins shared library"
 }
